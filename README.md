@@ -4,6 +4,7 @@
   <img src="docs/images/unanimous_hero_preview.jpg" alt="U_NANI_MOUS Career Workstation & Resume Studio UI" width="100%" style="border-radius: 14px; box-shadow: 0 20px 45px rgba(0,0,0,0.6);" />
 </p>
 
+
 <div align="center">
 
 # ⚡ U_NANI_MOUS
